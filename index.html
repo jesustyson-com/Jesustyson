@@ -906,7 +906,49 @@
           scroll-behavior: auto !important;
         }
       }
-    </style>
+    
+      /* Personal project portfolio */
+      .portfolio-section { padding-top: 54px; background: rgba(3, 7, 18, 0.42); }
+      .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 18px;
+        margin-top: 34px;
+      }
+      .portfolio-card {
+        min-height: 235px;
+        display: flex;
+        flex-direction: column;
+        padding: 22px;
+        border-radius: 22px;
+        background: linear-gradient(155deg, rgba(13, 26, 44, 0.94), rgba(7, 13, 25, 0.94));
+        border: 1px solid rgba(255,255,255,0.1);
+        transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+      }
+      .portfolio-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(0,200,255,0.42);
+        box-shadow: 0 22px 50px rgba(0,0,0,.28);
+      }
+      .portfolio-icon {
+        width: 48px; height: 48px; display: grid; place-items: center;
+        border-radius: 15px; margin-bottom: 18px; font-size: 1.2rem;
+        color: var(--cyan); background: linear-gradient(135deg, rgba(0,200,255,.14), rgba(139,92,246,.2));
+        border: 1px solid rgba(0,200,255,.2);
+      }
+      .portfolio-card h3 { margin: 0 0 8px; font-size: 1.05rem; letter-spacing: -.025em; }
+      .portfolio-card p { margin: 0 0 18px; color: var(--muted-soft); font-size: .88rem; }
+      .portfolio-card .btn { margin-top: auto; width: 100%; }
+      .portfolio-current {
+        color: #bbf7d0; font-size: .7rem; font-weight: 800; letter-spacing: .1em;
+        text-transform: uppercase; margin: -4px 0 10px;
+      }
+      @media (max-width: 980px) { .portfolio-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (max-width: 560px) {
+        .portfolio-grid { grid-template-columns: 1fr; }
+        .portfolio-card { min-height: 0; }
+      }
+</style>
   </head>
   <body>
     <header class="topbar" id="home">
@@ -1046,6 +1088,69 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section portfolio-section" id="my-projects">
+
+        <div class="container portfolio-section" aria-labelledby="portfolio-title">
+          <div class="eyebrow" style="margin: 0 auto 16px; display: flex; justify-content: center;">
+            <i class="fa-solid fa-grid-2"></i> My Digital Portfolio
+          </div>
+          <h2 class="section-title" id="portfolio-title">Explore My Projects</h2>
+          <p class="section-lead">A collection of websites and creative tools built under the JesusTyson33 brand. Choose a project to open it.</p>
+
+          <div class="portfolio-grid">
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-book-bible"></i></div>
+              <h3>Bible Verse Website</h3>
+              <p>Daily Bible verses and scripture reading experience.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/jesus-bible-/#daily" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-truck-fast"></i></div>
+              <h3>TAMIL PASANGA AI</h3>
+              <p>AI video creation and creative tools for the Tamil Pasanga community.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/aivideo/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-user-astronaut"></i></div>
+              <h3>JESUSTYSON Website</h3>
+              <p>Personal brand, creative services and AI video portfolio.</p>
+              <span class="portfolio-current">You are here</span>
+              <a class="btn btn-secondary btn-small" href="#home">Back to Home <i class="fa-solid fa-arrow-up"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-brain"></i></div>
+              <h3>Personal AI</h3>
+              <p>Your personal AI assistant experience.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/personal-ai-/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-clapperboard"></i></div>
+              <h3>Jesus Tyson – Netlify</h3>
+              <p>AI-powered video creation website.</p>
+              <a class="btn btn-primary btn-small" href="https://ai-video-creation-294f53.netlify.app/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-circle-question"></i></div>
+              <h3>Question Answer Site</h3>
+              <p>Study support and easy-to-understand question explanations.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/std/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-calculator"></i></div>
+              <h3>Accounts & Income Tax</h3>
+              <p>Accounting and income-tax calculation tools.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/accounts-income-tax/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
+            <article class="portfolio-card">
+              <div class="portfolio-icon"><i class="fa-solid fa-film"></i></div>
+              <h3>JESUS AI VIDEO EDITOR</h3>
+              <p>Browser-based video and image editing workspace.</p>
+              <a class="btn btn-primary btn-small" href="https://obito-33.github.io/jesus-ai-video-editor/" target="_blank" rel="noopener noreferrer">Visit Website <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </article>
           </div>
         </div>
       </section>
